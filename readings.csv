@@ -1,0 +1,3 @@
+timestamp,vessel_ref,deck,zone,position_frame,sensor_id,sensor_type,quantity,value,unit,quality_flag
+2026-12-20T11:58:00Z,VSL-0001,D5,FZ-3,112,T-0457,temperature,,24.6,degC,ok
+2026-12-20T11:58:00Z,VSL-0001,D5,FZ-3,114,G-0091,gas,CO,3.0,ppm,ok

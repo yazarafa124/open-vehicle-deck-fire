@@ -1,0 +1,30 @@
+{
+  "ovdf_version": "0.1",
+  "readings": [
+    {
+      "timestamp": "2026-12-20T11:58:00Z",
+      "vessel_ref": "VSL-0001",
+      "deck": "D5",
+      "zone": "FZ-3",
+      "position": { "frame": 112 },
+      "sensor_id": "T-0457",
+      "sensor_type": "temperature",
+      "value": 24.6,
+      "unit": "degC",
+      "quality_flag": "ok"
+    },
+    {
+      "timestamp": "2026-12-20T11:58:00Z",
+      "vessel_ref": "VSL-0001",
+      "deck": "D5",
+      "zone": "FZ-3",
+      "position": { "frame": 114 },
+      "sensor_id": "G-0091",
+      "sensor_type": "gas",
+      "quantity": "CO",
+      "value": 3.0,
+      "unit": "ppm",
+      "quality_flag": "ok"
+    }
+  ]
+}
